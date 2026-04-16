@@ -24,7 +24,8 @@ I'm Marcos Murilo Campos, a student at Brigham Young University-Idaho interested
 
 ## Let's Connect!
 
-- Here is my [LinkedIn] https://www.linkedin.com/in/mmcdsantos/
+- Here is my [![](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)]()
+ [LinkedIn] https://www.linkedin.com/in/mmcdsantos/
 - Here is my [Twitter] https://x.com/camposmmarcos
 
 Feel free to explore my repositories and don't hesitate to reach out. Happy coding! 🚀

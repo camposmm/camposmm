@@ -20,12 +20,16 @@ I'm Marcos Murilo Campos, a student at Brigham Young University-Idaho interested
     <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
     <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/>
 </div>
-- Skills: <Any Other Skills or Tools You Want to Highlight>
+- Skills: Write programs to accomplish meaningful tasks in a variety of domains.
+ Design websites that are visually appealing and effective.
+⋅ Develop dynamic webpages that follow standards and best practices.
+⋅ Learn and apply new technology and techniques in future programming
 
 ## Let's Connect!
 
 - Here is my [![](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)]()
- [LinkedIn] https://www.linkedin.com/in/mmcdsantos/
-- Here is my [Twitter] https://x.com/camposmmarcos
+ https://www.linkedin.com/in/mmcdsantos/
+- Here is my [![](https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white)]()
+  https://x.com/camposmmarcos
 
 Feel free to explore my repositories and don't hesitate to reach out. Happy coding! 🚀
